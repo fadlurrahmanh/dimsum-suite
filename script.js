@@ -1,15 +1,15 @@
 // GANTI nomor ini dengan nomor WhatsApp toko. Gunakan kode negara 62 tanpa tanda +.
-const WHATSAPP_NUMBER = "6281234567890";
+const WHATSAPP_NUMBER = "62882002849236";
 
 const products = [
-  { id: 1, name: "Chicken Siomay", category: "Dimsum Kukus", price: 15000, description: "Dimsum ayam lembut dengan rasa gurih.", image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" },
-  { id: 2, name: "Shrimp Dumpling", category: "Dimsum Kukus", price: 18000, description: "Pilihan dimsum udang dengan tekstur lembut.", image: "https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=700&q=80" },
-  { id: 3, name: "Beef Dumpling", category: "Dimsum Kukus", price: 18000, description: "Dumpling dengan isian daging sapi.", image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" },
-  { id: 4, name: "Dimsum Mentai", category: "Dimsum Kukus", price: 20000, description: "Dimsum dengan saus mentai creamy.", image: "https://images.unsplash.com/photo-1562802378-063ec186a863?auto=format&fit=crop&w=700&q=80" },
-  { id: 5, name: "Fried Wonton", category: "Dimsum Goreng", price: 15000, description: "Pangsit goreng renyah untuk teman santai.", image: "https://images.unsplash.com/photo-1625220194771-7ebeedada2b99?auto=format&fit=crop&w=700&q=80" },
-  { id: 6, name: "Spring Roll", category: "Dimsum Goreng", price: 15000, description: "Lumpia renyah dengan isian gurih.", image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" },
-  { id: 7, name: "Lemon Tea", category: "Minuman", price: 8000, description: "Teh segar dengan sentuhan lemon.", image: "https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=700&q=80" },
-  { id: 8, name: "Chocolate Drink", category: "Minuman", price: 10000, description: "Minuman cokelat manis dan nikmat.", image: "https://images.unsplash.com/photo-1542990253-0b8be7ecb6c5?auto=format&fit=crop&w=700&q=80" }
+  { id: 1, name: "Chicken Siomay", category: "Dimsum Kukus", price: 15000, description: "Dimsum ayam lembut dengan rasa gurih.", image: "https://cdn0-production-images-kly.akamaized.net/rt_qct8vwWuVXJ4Ci-jw2aPtr18=/1280x720/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/4866515/original/079968400_1718691988-shutterstock_2386097247.jpg" },
+  { id: 2, name: "Shrimp Dumpling", category: "Dimsum Kukus", price: 18000, description: "Pilihan dimsum udang dengan tekstur lembut.", image: "https://mission-food.com/wp-content/uploads/2021/11/Har-Gow-Crystal-Shrimp-Dumplings-21.jpg" },
+  { id: 3, name: "Beef Dumpling", category: "Dimsum Kukus", price: 18000, description: "Dumpling dengan isian daging sapi.", image: "https://thebesttraditionalfamilyrecipes.com/wp-content/uploads/2025/06/Beef-Dumpling-Recipe1.jpg" },
+  { id: 4, name: "Dimsum Mentai", category: "Dimsum Kukus", price: 20000, description: "Dimsum dengan saus mentai creamy.", image: "https://app.randu.co.id/storage/images/product/69e1fecda5d37170426163509.webp" },
+  { id: 5, name: "Fried Wonton", category: "Dimsum Goreng", price: 15000, description: "Pangsit goreng renyah untuk teman santai.", image: "https://bakedbree.com/wp-content/uploads/2023/04/Step9_Fried-Wontons-BB-1-800x1200.jpg" },
+  { id: 6, name: "Spring Roll", category: "Dimsum Goreng", price: 15000, description: "Lumpia renyah dengan isian gurih.", image: "https://mymorningmocha.com/wp-content/uploads/2023/11/vegetable-spring-rolls-recipe.jpg" },
+  { id: 7, name: "Lemon Tea", category: "Minuman", price: 8000, description: "Teh segar dengan sentuhan lemon.", image: "https://www.bakmigm.com/cfind/source/thumb/images/sku/cover_w480_h480_sku_lemon-es-teh.png" },
+  { id: 8, name: "Chocolate Drink", category: "Minuman", price: 10000, description: "Minuman cokelat manis dan nikmat.", image: "https://cdn.shopify.com/s/files/1/0615/1939/7055/files/Chocolate_Milkshake_5e7dcc59-c911-45e4-a453-1537ce1906ba_1200x.jpg?v=1675139594" }
 ];
 
 const cart = {};
@@ -103,7 +103,7 @@ function checkout() {
     showToast("Tambahkan menu ke keranjang terlebih dahulu");
     return;
   }
-  if (WHATSAPP_NUMBER === "6281234567890") {
+  if (WHATSAPP_NUMBER === "+62 882-0028-49236") {
     showToast("Ganti nomor WhatsApp toko di file script.js");
     return;
   }
@@ -164,6 +164,6 @@ mainNav.querySelectorAll("a").forEach(link => link.addEventListener("click", () 
 }));
 
 document.getElementById("year").textContent = new Date().getFullYear();
-document.getElementById("displayPhone").textContent = "+62 812-3456-7890 (contoh)";
+document.getElementById("displayPhone").textContent = "+62 882-0028-49236 (Amey Cute)";
 renderProducts();
 updateCart();
